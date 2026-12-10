@@ -10,11 +10,6 @@ const REVIEWS = [
         role: "Professeur de Français",
     },
     {
-        text: "قبل، كنت أقدم دروسي بشكل عادي ولم أكن أصل إلى عدد كبير من التلاميذ. مع الوقت، تطورت طريقتي في العمل وأصبحت صورتي أكثر احترافية، مما ساعدني على الوصول إلى تلاميذ أكثر اهتمامًا. اليوم، أقسامي ممتلئة وأتوصل بطلبات تسجيل بشكل مستمر.",
-        author: "عثمان جبري",
-        role: "أستاذ اللغة العربية",
-    },
-    {
         text: "Je ne pensais pas que le digital pouvait autant impacter mon activité. En quelques semaines, With Khalil a transformé mon image et optimisé ma présence en ligne. Aujourd’hui, je suis perçu comme une référence dans mon domaine.",
         author: "REDA EL BOUKHARI.",
         role: "Professeur de SVT",
@@ -67,7 +62,7 @@ export default function Testimonials() {
                     initial="hidden"
                     whileInView="visible"
                     viewport={{ once: true, margin: "-100px" }}
-                    className="grid grid-cols-1 md:grid-cols-3 gap-8 relative z-10"
+                    className="grid grid-cols-1 md:grid-cols-2 gap-8 relative z-10 max-w-5xl mx-auto"
                 >
                     {REVIEWS.map((review, i) => (
                         <motion.div
