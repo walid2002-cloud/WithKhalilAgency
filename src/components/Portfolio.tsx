@@ -118,10 +118,13 @@ const PLACEHOLDER_THUMBS = [
 function VideoCard({
   realisation,
   index,
+  centered = false,
   onClick,
 }: {
   realisation: Realisation;
   index: number;
+  /** Dernière carte seule sur sa ligne : on la centre sur desktop */
+  centered?: boolean;
   onClick: () => void;
 }) {
   return (
@@ -133,10 +136,14 @@ function VideoCard({
       viewport={{ once: true, margin: "-100px" }}
       variants={staggerVariants}
       onClick={onClick}
-      className="group relative w-full rounded-3xl overflow-hidden aspect-[4/3] bg-charcoal text-left cursor-pointer focus:outline-none focus:ring-2 focus:ring-neon-blue/50 focus:ring-offset-2 focus:ring-offset-background
+      className={`group relative w-full rounded-3xl overflow-hidden aspect-[4/3] bg-charcoal text-left cursor-pointer focus:outline-none focus:ring-2 focus:ring-neon-blue/50 focus:ring-offset-2 focus:ring-offset-background
         ring-1 ring-white/[0.06] shadow-[0_0_0_1px_rgba(0,229,255,0.05),0_20px_50px_rgba(0,0,0,0.5)]
         hover:shadow-[0_0_0_1px_rgba(0,229,255,0.2),0_0_30px_rgba(0,229,255,0.08),0_20px_50px_rgba(0,0,0,0.6)] hover:ring-neon-blue/25
-        transition-all duration-500"
+        transition-all duration-500 ${
+          centered
+            ? "md:col-span-2 md:justify-self-center md:w-[calc(50%-1rem)] lg:w-[calc(50%-1.5rem)]"
+            : ""
+        }`}
     >
       {/* Thumbnail - vidéo chargée uniquement au clic (modal) */}
       <div className="absolute inset-0 overflow-hidden rounded-3xl">
@@ -316,6 +323,10 @@ export default function Portfolio() {
               key={r.id}
               realisation={r}
               index={i}
+              centered={
+                filteredRealisations.length % 2 === 1 &&
+                i === filteredRealisations.length - 1
+              }
               onClick={() => openModal(r)}
             />
           ))
