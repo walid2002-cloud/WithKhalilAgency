@@ -118,11 +118,6 @@ export const translations = {
           role: "Professeur de Français",
         },
         {
-          text: "قبل، كنت أقدم دروسي بشكل عادي ولم أكن أصل إلى عدد كبير من التلاميذ. مع الوقت، تطورت طريقتي في العمل وأصبحت صورتي أكثر احترافية، مما ساعدني على الوصول إلى تلاميذ أكثر اهتمامًا. اليوم، أقسامي ممتلئة وأتوصل بطلبات تسجيل بشكل مستمر.",
-          author: "عثمان جبري",
-          role: "أستاذ اللغة العربية",
-        },
-        {
           text: "Je ne pensais pas que le digital pouvait autant impacter mon activité. En quelques semaines, With Khalil a transformé mon image et optimisé ma présence en ligne. Aujourd'hui, je suis perçu comme une référence dans mon domaine.",
           author: "REDA EL BOUKHARI.",
           role: "Professeur de SVT",
@@ -252,11 +247,6 @@ export const translations = {
           role: "French Teacher",
         },
         {
-          text: "قبل، كنت أقدم دروسي بشكل عادي ولم أكن أصل إلى عدد كبير من التلاميذ. مع الوقت، تطورت طريقتي في العمل وأصبحت صورتي أكثر احترافية، مما ساعدني على الوصول إلى تلاميذ أكثر اهتمامًا. اليوم، أقسامي ممتلئة وأتوصل بطلبات تسجيل بشكل مستمر.",
-          author: "عثمان جبري",
-          role: "أستاذ اللغة العربية",
-        },
-        {
           text: "I didn't think digital could impact my activity so much. In a few weeks, With Khalil transformed my image and optimized my online presence. Today I'm seen as a reference in my field.",
           author: "REDA EL BOUKHARI.",
           role: "SVT Teacher",
@@ -384,11 +374,6 @@ export const translations = {
           text: "قبل العمل مع With Khalil، واجهت صعوبة في التميز رغم خبرتي. بفضل استراتيجيتهم وجودة المحتوى، أصبحت صورتي أكثر احترافية. اليوم حصصي ممتلئة وأتلقى طلبات كل أسبوع دون جهد.",
           author: "الأستاذ محسين",
           role: "أستاذ اللغة الفرنسية",
-        },
-        {
-          text: "قبل، كنت أقدم دروسي بشكل عادي ولم أكن أصل إلى عدد كبير من التلاميذ. مع الوقت، تطورت طريقتي في العمل وأصبحت صورتي أكثر احترافية، مما ساعدني على الوصول إلى تلاميذ أكثر اهتمامًا. اليوم، أقسامي ممتلئة وأتوصل بطلبات تسجيل بشكل مستمر.",
-          author: "عثمان جبري",
-          role: "أستاذ اللغة العربية",
         },
         {
           text: "لم أكن أظن أن الرقمي يمكن أن يؤثر بهذا القدر على نشاطي. في أسابيع قليلة، حول With Khalil صورتي وحسّن حضوري على الإنترنت. اليوم يُنظر إلي كمرجع في مجالي.",
