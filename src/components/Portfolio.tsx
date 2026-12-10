@@ -67,13 +67,6 @@ const REALISATIONS: Realisation[] = [
     videoSrc: "/realisations/maitre-mouhcine-pb.mov",
     thumbnailSrc: "/thumbs/maitre-mouhcine-pb.jpg",
   },
-  {
-    id: "8",
-    title: "Othmane Jabri",
-    category: "personal_branding",
-    videoSrc: "/realisations/othmane-jabri.mov",
-    thumbnailSrc: "/thumbs/othmane-jabri.jpg",
-  },
 ];
 
 const staggerVariants: Variants = {
