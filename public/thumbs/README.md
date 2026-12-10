@@ -12,6 +12,5 @@ Ajoutez ici vos images d'aperçu (format JPG ou PNG recommandé, ~800px de large
 - `zak-eco.jpg`
 - `prof-essakhi.jpg`
 - `maitre-mouhcine-pb.jpg`
-- `othmane-jabri.jpg`
 
 En attendant, des placeholders Unsplash s'affichent automatiquement.
